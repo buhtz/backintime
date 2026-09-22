@@ -2500,7 +2500,7 @@ def _get_state_data_from_config(cfg: config.Config) -> StateData:
 
     # qt.show_hidden_files
     data.mainwindow_show_hidden = cfg.the_dict().get(
-        'qt.show_hidden_files', False
+        'qt.show_hidden_files', True
     )
 
     # Coordinates and dimensions
